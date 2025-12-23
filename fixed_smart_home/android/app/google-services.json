@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440485190252",
+    "project_id": "smart-home-app-a0690",
+    "storage_bucket": "smart-home-app-a0690.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440485190252:android:6d28d0a0d6c53c2bb21649",
+        "android_client_info": {
+          "package_name": "com.example.flutter_smart_home_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb-VBXpMUDcwxH143IJd9gvk1G6T8sKgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
